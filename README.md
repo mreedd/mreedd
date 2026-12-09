@@ -5,7 +5,7 @@
 ## 👨‍🎓 About Me
 
 <p>
-    I am a <strong>third-year student</strong> pursuing a <strong>Bachelor of Science in Information Technology (BSIT)</strong> at <strong>Our Lady of Fatima University (OLFU)</strong>.
+    I am a <strong>4th year student</strong> pursuing a <strong>Bachelor of Science in Information Technology (BSIT)</strong> at <strong>Our Lady of Fatima University (OLFU)</strong>.
 </p>
 
 <p>
